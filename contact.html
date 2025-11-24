@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ | Green Homes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">Green Homes</a>
+                <nav class="nav">
+                    <a href="index.html">ホーム</a>
+                    <a href="properties.html">物件検索</a>
+                    <a href="contact.html">お問い合わせ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section style="padding: 140px 0 60px; background: var(--light);">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 16px;">お問い合わせ</h1>
+            <p style="color: var(--text-light);">物件に関するご質問、ご相談はお気軽にどうぞ</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+                <div class="reveal">
+                    <h2 style="font-size: 2rem; margin-bottom: 24px;">お問い合わせフォーム</h2>
+                    <form style="background: white; padding: 40px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); border-radius: 8px;">
+                        <div class="form-group">
+                            <label>お名前 <span style="color: red;">*</span></label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>メールアドレス <span style="color: red;">*</span></label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>電話番号</label>
+                            <input type="tel">
+                        </div>
+                        <div class="form-group">
+                            <label>お問い合わせ内容 <span style="color: red;">*</span></label>
+                            <select required>
+                                <option>物件について</option>
+                                <option>内見の予約</option>
+                                <option>資料請求</option>
+                                <option>その他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>詳細 <span style="color: red;">*</span></label>
+                            <textarea rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">送信する</button>
+                    </form>
+                </div>
+
+                <div class="reveal" style="transition-delay: 0.2s">
+                    <h2 style="font-size: 2rem; margin-bottom: 24px;">店舗情報</h2>
+                    <div style="background: var(--light); padding: 32px; border-radius: 8px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">📍 本店</h3>
+                        <p style="color: var(--text-light); line-height: 2;">
+                            〒150-0000<br>
+                            東京都渋谷区〇〇1-2-3<br>
+                            Green Homesビル 1F
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 32px; border-radius: 8px; margin-bottom: 24px;">
+                        <h3 style="margin-bottom: 16px;">📞 電話</h3>
+                        <p style="color: var(--text-light); line-height: 2;">
+                            フリーダイヤル: 0120-123-456<br>
+                            受付時間: 9:00-18:00（年中無休）
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 32px; border-radius: 8px;">
+                        <h3 style="margin-bottom: 16px;">✉️ メール</h3>
+                        <p style="color: var(--text-light);">
+                            info@greenhomes.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Green Homes</h4>
+                    <p>理想の住まいを見つけるお手伝い</p>
+                </div>
+                <div class="footer-section">
+                    <h4>メニュー</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="properties.html">物件検索</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>サービス</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">売買</a></li>
+                        <li><a href="#">賃貸</a></li>
+                        <li><a href="#">管理</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <p>TEL: 0120-123-456<br>受付: 9:00-18:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Green Homes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
